@@ -24,7 +24,7 @@
 
 .modern-btn::before{
     content:"";
-    background-color: #35173f;
+    background-color: rgba(255,0, 0, 0.6);
     position: absolute;
     left: 0;
     right: 0;
